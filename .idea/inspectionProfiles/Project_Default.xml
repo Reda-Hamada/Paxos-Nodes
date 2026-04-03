@@ -1,0 +1,67 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="pydantic" />
+          <option value="pydantic-settings" />
+          <option value="httpx" />
+          <option value="requests" />
+          <option value="aiohttp" />
+          <option value="scikit-learn" />
+          <option value="xgboost" />
+          <option value="tensorflow" />
+          <option value="keras" />
+          <option value="numpy" />
+          <option value="pandas" />
+          <option value="scipy" />
+          <option value="statsmodels" />
+          <option value="prophet" />
+          <option value="matplotlib" />
+          <option value="seaborn" />
+          <option value="plotly" />
+          <option value="python-multipart" />
+          <option value="python-dotenv" />
+          <option value="jsonschema" />
+          <option value="pytz" />
+          <option value="loguru" />
+          <option value="pytest" />
+          <option value="pytest-asyncio" />
+          <option value="pytest-cov" />
+          <option value="black" />
+          <option value="flake8" />
+          <option value="pylint" />
+          <option value="redis" />
+          <option value="pymongo" />
+          <option value="cachetools" />
+          <option value="apscheduler" />
+          <option value="geopy" />
+          <option value="python-dateutil" />
+          <option value="fastapi-cors" />
+          <option value="joblib" />
+          <option value="pickle5" />
+          <option value="earthaccess" />
+          <option value="netCDF4" />
+          <option value="h5py" />
+          <option value="xarray" />
+          <option value="openaq" />
+          <option value="pyowm" />
+          <option value="orjson" />
+          <option value="cryptography" />
+          <option value="slowapi" />
+          <option value="prometheus-fastapi-instrumentator" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="bool.type" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

@@ -1,0 +1,90 @@
+services:
+  node1:
+    build: ./app
+    ports:
+      - "5001:5000"
+    environment:
+      - NODE_NAME=node1
+      - ALL_NODES=node1,node2,node3,node4,node5
+    networks:
+      - paxos-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  node2:
+    build: ./app
+    ports:
+      - "5002:5000"
+    environment:
+      - NODE_NAME=node2
+      - ALL_NODES=node1,node2,node3,node4,node5
+    networks:
+      - paxos-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  node3:
+    build: ./app
+    ports:
+      - "5003:5000"
+    environment:
+      - NODE_NAME=node3
+      - ALL_NODES=node1,node2,node3,node4,node5
+    networks:
+      - paxos-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+
+  node4:
+    build: ./app
+    ports:
+      - "5004:5000"
+    environment:
+      - NODE_NAME=node4
+      - ALL_NODES=node1,node2,node3,node4,node5
+    networks:
+      - paxos-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  node5:
+    build: ./app
+    ports:
+      - "5005:5000"
+    environment:
+      - NODE_NAME=node5
+      - ALL_NODES=node1,node2,node3,node4,node5
+    networks:
+      - paxos-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+networks:
+  paxos-net:
+    driver: bridge
